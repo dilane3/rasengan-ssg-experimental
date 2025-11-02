@@ -1,0 +1,122 @@
+{
+  "__vite-optional-peer-dep:@rasenganjs/mdx:rasengan:false": {
+    "file": "assets/mdx_rasengan_false-Lh0LX5yg.js",
+    "name": "mdx_rasengan_false",
+    "src": "__vite-optional-peer-dep:@rasenganjs/mdx:rasengan:false",
+    "isDynamicEntry": true
+  },
+  "_router-D8aG2o-3.js": {
+    "file": "assets/router-D8aG2o-3.js",
+    "name": "router",
+    "imports": [
+      "_vendor-BV-PKq--.js"
+    ],
+    "dynamicImports": [
+      "src/app/_routes/articles/index.page.tsx",
+      "src/app/_routes/experiences/index.page.tsx",
+      "src/app/_routes/index.page.tsx",
+      "src/app/_routes/layout.tsx",
+      "src/app/_routes/projects/index.page.tsx"
+    ]
+  },
+  "_shared-components-IQ5OeTVH.js": {
+    "file": "assets/shared-components-IQ5OeTVH.js",
+    "name": "shared-components",
+    "imports": [
+      "_vendor-BV-PKq--.js"
+    ],
+    "assets": [
+      "assets/dilane3-cv-DlYPelPh.pdf"
+    ]
+  },
+  "_vendor-BV-PKq--.js": {
+    "file": "assets/vendor-BV-PKq--.js",
+    "name": "vendor",
+    "dynamicImports": [
+      "__vite-optional-peer-dep:@rasenganjs/mdx:rasengan:false"
+    ],
+    "css": [
+      "assets/vendor-DY7ttNr5.css"
+    ]
+  },
+  "_vendor-DY7ttNr5.css": {
+    "file": "assets/vendor-DY7ttNr5.css",
+    "src": "_vendor-DY7ttNr5.css"
+  },
+  "src/app/_routes/articles/index.page.tsx": {
+    "file": "assets/index.page-CpJ2003q.js",
+    "name": "index.page",
+    "src": "src/app/_routes/articles/index.page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js"
+    ]
+  },
+  "src/app/_routes/experiences/index.page.tsx": {
+    "file": "assets/index.page-xnx9oUid.js",
+    "name": "index.page",
+    "src": "src/app/_routes/experiences/index.page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js",
+      "_shared-components-IQ5OeTVH.js"
+    ]
+  },
+  "src/app/_routes/index.page.tsx": {
+    "file": "assets/index.page-BtTCwC95.js",
+    "name": "index.page",
+    "src": "src/app/_routes/index.page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js",
+      "_shared-components-IQ5OeTVH.js"
+    ]
+  },
+  "src/app/_routes/layout.tsx": {
+    "file": "assets/layout-DrGKh0HU.js",
+    "name": "layout",
+    "src": "src/app/_routes/layout.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js",
+      "_shared-components-IQ5OeTVH.js"
+    ]
+  },
+  "src/app/_routes/projects/index.page.tsx": {
+    "file": "assets/index.page-BMRRak99.js",
+    "name": "index.page",
+    "src": "src/app/_routes/projects/index.page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js",
+      "_shared-components-IQ5OeTVH.js"
+    ]
+  },
+  "src/app/app.router.ts": {
+    "file": "assets/app.router-DnOoII39.js",
+    "name": "app.router",
+    "src": "src/app/app.router.ts",
+    "isEntry": true,
+    "imports": [
+      "_router-D8aG2o-3.js",
+      "_vendor-BV-PKq--.js"
+    ]
+  },
+  "src/assets/cv/dilane3-cv.pdf": {
+    "file": "assets/dilane3-cv-DlYPelPh.pdf",
+    "src": "src/assets/cv/dilane3-cv.pdf"
+  },
+  "src/index.ts": {
+    "file": "assets/index-1OuEijmy.js",
+    "name": "index",
+    "src": "src/index.ts",
+    "isEntry": true,
+    "imports": [
+      "_vendor-BV-PKq--.js",
+      "_router-D8aG2o-3.js"
+    ],
+    "css": [
+      "assets/index-Cb-IMUQU.css"
+    ]
+  }
+}

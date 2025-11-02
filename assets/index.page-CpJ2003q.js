@@ -1,0 +1,1 @@
+import{j as e}from"./vendor-BV-PKq--.js";const t=()=>e.jsx("section",{className:"bg-background text-foreground",children:e.jsx("h1",{children:"Articles"})});t.metadata={title:"Articles",description:"Articles Page"};export{t as default};
